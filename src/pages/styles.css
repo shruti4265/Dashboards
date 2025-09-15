@@ -1,0 +1,360 @@
+:root {
+    --primary-accent: #0D9488; 
+    --primary-accent-light: #F0FDFA;
+    --bg-main: #F8FAFC;
+    --bg-content: #ffffff;
+    --border-color: #E2E8F0;
+    --text-primary: #0F172A;
+    --text-secondary: #64748B;
+    --text-light: #94A3B8;
+    --green: #22C55E;
+    --yellow: #F59E0B;
+    --red: #EF4444;
+}
+
+body.dark-mode {
+    --primary-accent: #2DD4BF;
+    --primary-accent-light: #115E59;
+    --bg-main: #020617;
+    --bg-content: #0F172A;
+    --border-color: #334155;
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --text-light: #64748B;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem; 
+    background-color: var(--bg-content);
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.brand-logo {
+    background-color: var(--primary-accent);
+    color: var(--bg-content);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem; 
+}
+.action-button {
+    display: flex;
+    align-items: center;
+    padding: 0.6rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-content);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.action-button:hover {
+    border-color: var(--primary-accent);
+    color: var(--primary-accent);
+}
+.action-button.primary {
+    background-color: var(--primary-accent);
+    border-color: var(--primary-accent);
+    color: var(--bg-content) !important;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    font-weight: 500;
+}
+.action-button.primary span { 
+    display: none; 
+} 
+.action-button.primary svg { 
+    margin-right: 0; 
+}
+.user-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    background-color: var(--primary-accent-light);
+    color: var(--primary-accent);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.main-content {
+    padding: 1.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.page-header { 
+    margin-bottom: 1.5rem; 
+}
+.page-header h1 { 
+    font-size: 1.8rem; 
+    font-weight: 700; 
+} 
+.page-header p { 
+    font-size: 1rem; 
+    color: var(--text-secondary); 
+}
+
+.overall-attendance-card {
+    background-color: var(--bg-content);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+}
+.overall-stats { 
+    text-align: center; 
+}
+.overall-percentage { 
+    font-size: 3rem; 
+    font-weight: 700; 
+    color: var(--primary-accent); 
+}
+.overall-status { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 0.5rem; 
+    font-weight: 600; 
+    margin-top: 0.25rem; 
+}
+.stat-details { 
+    list-style: none; 
+    display: flex; 
+    gap: 1.5rem; 
+    width: 100%; 
+    justify-content: space-around;
+}
+.stat-detail-item { 
+    display: flex; 
+    flex-direction: column; 
+}
+.stat-detail-item span:first-child { 
+    color: var(--text-secondary); 
+    font-size: 0.8rem;
+}
+.stat-detail-item span:last-child { 
+    font-weight: 600; 
+    color: var(--text-primary); 
+    font-size: 1rem; 
+}
+
+.courses-section h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.courses-grid { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 1rem; 
+} 
+.course-card {
+    background-color: var(--bg-content);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+}
+.card-header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+    margin-bottom: 1rem; 
+}
+.course-title { 
+    font-size: 1.1rem; 
+    font-weight: 600; 
+}
+.status-tag { 
+    font-size: 0.75rem; 
+    font-weight: 600; 
+    padding: 0.25rem 0.6rem; 
+    border-radius: 99px; 
+}
+.status-tag.green { 
+    background-color: #D1FAE5; 
+    color: #065F46; 
+}
+.status-tag.yellow { 
+    background-color: #FEF3C7; 
+    color: #92400E; 
+}
+.status-tag.red { 
+    background-color: #FEE2E2; 
+    color: #991B1B; 
+}
+body.dark-mode .status-tag.green { 
+    background-color: #052e16; 
+    color: #6ee7b7; 
+}
+body.dark-mode .status-tag.yellow { 
+    background-color: #422006; 
+    color: #fcd34d; 
+}
+body.dark-mode .status-tag.red { 
+    background-color: #450a0a; 
+    color: #fca5a5; 
+}
+
+.attendance-percentage { 
+    font-size: 2.2rem; 
+    font-weight: 700; 
+    margin-bottom: 0.75rem; 
+}
+.progress-bar-container { 
+    background-color: var(--bg-main); 
+    border-radius: 10px; 
+    height: 6px; 
+    width: 100%; 
+    overflow: hidden; 
+}
+.progress-bar { 
+    height: 100%; 
+    border-radius: 10px; 
+    width: var(--progress-width, 0%); 
+    background-color: var(--primary-accent); 
+}
+.card-footer { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-top: 1rem; 
+    font-size: 0.8rem; 
+    color: var(--text-light); 
+}
+.footer-item { 
+    display: flex; 
+    align-items: center; 
+    gap: 0.5rem; 
+}
+.footer-item svg { 
+    fill: var(--text-light); 
+}
+.course-card.teacher-card {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.course-card.teacher-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05); 
+}
+.teacher-card .card-header {
+    margin-bottom: 1rem;
+}
+.course-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+}
+.course-code {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-top: 0.1rem;
+}
+.teacher-card .card-footer {
+    border-top: 1px solid var(--border-color);
+    padding-top: 1rem;
+    margin-top: auto; 
+}
+.qr-modal-overlay { position: fixed; inset: 0; background-color: rgba(0, 0, 0, 0.7); display: flex; align-items: center; justify-content: center; z-index: 50; }
+.qr-modal-content { background-color: var(--bg-content); padding: 2rem; border-radius: 12px; text-align: center; max-width: 400px; width: 90%; }
+.qr-modal-header { font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; }
+.qr-modal-subheader { color: var(--text-secondary); margin-bottom: 1.5rem; }
+.qr-code-container { padding: 1rem; background-color: white; border-radius: 8px; display: inline-block; margin-bottom: 1.5rem; }
+.qr-modal-close-btn { width: 100%; padding: 0.75rem; font-size: 1rem; background-color: var(--primary-accent); border-color: var(--primary-accent); color: var(--bg-content); }
+.card-action-button {
+    font-family: 'Poppins', sans-serif;
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.card-action-button:hover {
+    background-color: var(--primary-accent-light);
+    border-color: var(--primary-accent);
+    color: var(--primary-accent);
+}
+@media (min-width: 768px) {
+    .navbar { 
+        padding: 1rem 3rem; 
+    }
+    .navbar-brand { 
+        font-size: 1.5rem;
+    }
+    .brand-logo { 
+        width: 36px; 
+        height: 36px; 
+        font-size: 1.2rem; 
+    }
+    .user-avatar {
+        width: 40px; 
+        height: 40px; 
+        font-size: 1.1rem; 
+        }
+    .action-button.primary span { 
+        display: inline; 
+    } 
+    .action-button.primary svg { 
+        margin-right: 0.5rem; 
+    }
+    .main-content { 
+        padding: 2.5rem 3rem; 
+    }
+    .page-header h1 { 
+        font-size: 2.2rem; 
+    }
+    .overall-attendance-card {
+        flex-direction: row; 
+        align-items: center;
+        text-align: left;
+    }
+    .overall-stats { 
+        text-align: left; 
+    }
+    .courses-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+        gap: 1.5rem;
+    }
+}
+
